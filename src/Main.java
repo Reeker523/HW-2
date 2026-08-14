@@ -48,7 +48,7 @@ var totalweight = boxer2 % boxer1;
         var totalhours = 640;
                 var timeoneemployeeanhour = 8;
                 var allworkman = totalhours / timeoneemployeeanhour;
-                System.out.println("Всего работников в компании " + allworkman +  " человек");
+                System.out.println("Всего работников в данной компании " + allworkman +  " человек");
                 var newemployees = allworkman + 94;
 var hourallemployee =  timeoneemployeeanhour * newemployees;
                 System.out.println("Если в компании работает " + newemployees + " человек, то всего " + hourallemployee + " часа работы может быть поделено между сотрудниками");
